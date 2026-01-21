@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Trabajador</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+    }
+    .box {
+      width: 300px;
+      margin: 100px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+    }
+    input, button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h3>Ingreso</h3>
+  <form method="POST">
+    <input type="text" name="dni" placeholder="DNI" required>
+    <input type="text" name="codigo" placeholder="Código trabajador" required>
+    <button>Validar</button>
+  </form>
+
+  {% if error %}
+    <p style="color:red">❌ Datos incorrectos</p>
+  {% endif %}
+</div>
+
+</body>
+</html>
